@@ -3,8 +3,8 @@ class Xping < Formula
 
   desc "Beautiful CLI network diagnostics: ping, trace, mtr, DNS, TLS, HTTP and more"
   homepage "https://mehaskari.github.io/xping/"
-  url "https://files.pythonhosted.org/packages/36/cc/fe616ee5b7aba57f7171cc80382eb121b1fb210dcedccab46536ffa44661/xping-1.8.0.tar.gz"
-  sha256 "bad4363ac344011175038d6553ca00157ac62e19d01f1b56da559ef9cdf68557"
+  url "https://files.pythonhosted.org/packages/18/90/0462c36a4e52a3137ddb9bbeaba0e15007929a664f9e11ffb0404840ef98/xping-1.9.0.tar.gz"
+  sha256 "540cab681d6d306e365bbd0844f777f8a419edfe26844ddd3f06ca7e741cea2a"
   license "MIT"
 
   depends_on "python@3.14"
